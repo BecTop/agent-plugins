@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agent memory",
+    "description": "Persistent long-term memory for one agent profile: tools memory_store / memory_recall / memory_forget / memory_list / memory_stats keep records in the profile storage file and survive restarts. Works with no external service (lexical ranking). Optionally set qdrantUrl on the agent-memory-engine row to mirror the same records to a Qdrant collection and rank by vector similarity; if that store is unreachable the plugin says so in memory_stats and keeps answering from the lexical ranking. Set namespace when several agents share one Qdrant head so their records stay separated. Turning the plugin off hides the five tools; stored records stay in the file."
+  }
+}

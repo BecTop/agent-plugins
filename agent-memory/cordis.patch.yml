@@ -1,0 +1,19 @@
+# @local/agent-memory — bundle layer: two rows.
+# The engine row holds the tunable values (qdrantUrl empty = lexical mode, no
+# external service at all). The tools row registers the five memory tools.
+# The base composition already mounts storageDomain, so this layer declares
+# nothing outside the bundle.
+- insert:
+    - id: agent-memory-engine
+      name: '@local/agent-memory/engine-plugin'
+      config:
+        qdrantUrl: ''
+        qdrantCollection: agent_memory
+        qdrantApiKeyEnv: ''
+        qdrantDim: 768
+        namespace: ''
+        maxRecords: 5000
+        lexicalBonusWeight: 0.15
+    - id: agent-memory
+      name: '@local/agent-memory'
+      inject: ['agentMemoryEngine']

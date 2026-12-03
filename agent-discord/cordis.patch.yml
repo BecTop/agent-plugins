@@ -1,0 +1,29 @@
+# @local/agent-discord — bundle layer: one row with the tunable values.
+# The token is not here: it lives in the credential store
+# (record `agent-discord/bot`) or in the environment named by envToken.
+# Turn gatewayEnabled off to keep only the REST tools.
+- insert:
+    - id: agent-discord
+      name: '@local/agent-discord'
+      config:
+        credentialsKey: 'agent-discord/bot'
+        envToken: DISCORD_BOT_TOKEN
+        apiBaseUrl: 'https://discord.com/api/v10'
+        gatewayEnabled: true
+        listenOwnMessages: false
+        allowBots: false
+        intents:
+          channels: true
+          threads: true
+          directMessages: true
+          messageContent: true
+          guildMembers: false
+        channels: ''
+        denyChannels: ''
+        guilds: ''
+        bufferMax: 200
+        wakeOn: 'off'
+        agentId: ''
+        helperPath: ''
+        catchupLimit: 40
+        requestTimeoutMs: 25000

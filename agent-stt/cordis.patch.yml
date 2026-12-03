@@ -1,0 +1,20 @@
+# @local/agent-stt — one row, no engine split: the whole plugin is a thin
+# HTTP client for a local speech-to-text hub, so there is nothing to keep
+# running and nothing to persist. Fill sttUrl with the hub your agents can
+# actually reach (loopback, LAN, or tailnet), set sttUser/sttPassword, or
+# leave both empty if your hub speaks an OpenAI-compatible endpoint without
+# auth and pass sttBearerEnv instead.
+- insert:
+    - id: agent-stt
+      name: '@local/agent-stt'
+      config:
+        sttUrl: 'http://127.0.0.1:8888'
+        sttModel: 'large-v3-turbo'
+        sttUser: ''
+        sttPassword: ''
+        sttBearerEnv: ''
+        sttPath: '/api/inference/audio/transcribe/raw'
+        openaiMode: false
+        timeoutSeconds: 180
+        maxMb: 40
+        allowRemote: false

@@ -1,0 +1,6 @@
+{
+  "title": "Speech-to-text ears for agents",
+  "description": "Three tools (stt_health, stt_transcribe, stt_transcribe_url) that give any agent ears: a local speech-to-text hub turns audio files and message attachments into text. Works out of the box with an Unsloth Studio style raw endpoint or an OpenAI-compatible /v1/audio/transcriptions.",
+  "longDescription": "Agents that listen to chats or voice notes need ears, and shipping a model per agent is absurd. This bundle registers thin tools over one HTTP endpoint you already run: stt_health authenticates and reports hub/model readiness, stt_transcribe converts a file on the agent machine (wav/mp3/ogg/opus/m4a/aac/flac/webm, container sniffed from magic bytes), stt_transcribe_url downloads a direct media URL (e.g. a Discord attachment) and transcribes it, off by default. Configure sttUrl, sttUser/sttPassword (or sttBearerEnv/openaiMode), keep maxMb/timeoutSeconds honest for your GPU, and your agents can hear.",
+  "icon": "Microphone turning into a waveform with an agent glyph"
+}

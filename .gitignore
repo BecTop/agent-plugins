@@ -1,0 +1,19 @@
+# секреты и локальная среда — никогда в git
+*.env
+.env
+*token*.txt
+*secret*
+node_modules/
+npm-debug.log*
+
+# временное и самопроверочный шум
+*.tmp
+selftest-work/
+live-probe-work/
+probe-work/
+
+# резервные копии и логи
+*.bak
+*.bak-*
+logs/
+*.log

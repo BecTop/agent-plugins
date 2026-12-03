@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="microphone with waveform">
+  <rect width="64" height="64" rx="12" fill="#101418"/>
+  <g stroke="#36c6a4" stroke-width="3" stroke-linecap="round" fill="none">
+    <line x1="8" y1="32" x2="12" y2="32"/>
+    <line x1="16" y1="24" x2="16" y2="40"/>
+    <line x1="22" y1="28" x2="22" y2="36"/>
+  </g>
+  <rect x="34" y="12" width="12" height="24" rx="6" fill="#36c6a4"/>
+  <path d="M30 32a10 10 0 0 0 20 0" fill="none" stroke="#e8eef2" stroke-width="3" stroke-linecap="round"/>
+  <line x1="40" y1="42" x2="40" y2="50" stroke="#e8eef2" stroke-width="3" stroke-linecap="round"/>
+  <line x1="33" y1="50" x2="47" y2="50" stroke="#e8eef2" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#f2b705">
+    <circle cx="54" cy="16" r="2.4"/>
+    <circle cx="57" cy="24" r="1.8"/>
+  </g>
+</svg>
